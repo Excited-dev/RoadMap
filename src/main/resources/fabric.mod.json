@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "roadmap",
+	"version": "${version}",
+	"name": "RoadMap",
+	"description": "Elegant circular minimap with real-time terrain rendering and a customizable info HUD — coordinates, biome, direction, FPS, time, and light level, all in one lightweight client-side mod.",
+	"authors": [
+		"RoadMap Team"
+	],
+	"contact": {
+	},
+	"license": "GNU GPL v3.0",
+	"icon": "assets/roadmap/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.roadmap.RoadMapMod"
+		],
+		"client": [
+			"com.roadmap.client.RoadMapClient"
+		]
+	},
+	"mixins": [
+		"roadmap.mixins.json",
+		{
+			"config": "roadmap.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
